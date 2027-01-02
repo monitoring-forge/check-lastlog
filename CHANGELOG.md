@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.23](https://github.com/monitoring-forge/check-lastlog/compare/v0.0.22...v0.0.23) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-lastlog/pull/66
+
 ## [v0.0.22](https://github.com/monitoring-forge/check-lastlog/compare/v0.0.21...v0.0.22) - 2026-12-28
 
 - ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/check-lastlog/pull/64
